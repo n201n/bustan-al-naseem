@@ -56,7 +56,8 @@ Run `npm test` to rebuild and check the bundle, fonts, audio banks and camera pa
 ## How the garden was made
 
 - [Development guide](docs/GUIDE.md) covers the renderer, audio samples, controls, optional Blender and sky generation steps, and performance trade-offs.
-- [Prompt collection](prompts/README.md) separates the original art brief and [seven texture prompts](Textures.md) from the reconstructed design brief and new bilingual editing examples.
+- [The first prompt and follow-ups](prompts/Prompt.md) show how two images of an overgrown station inspired a white Mediterranean garden with Arabic lettering. The [Afterlight brief](prompts/realism.md) came later, when the garden was already playable.
+- The [prompt collection](prompts/README.md) includes the [seven texture prompts](Textures.md), a reconstructed design brief and bilingual examples for editing the game.
 - [Contributing](CONTRIBUTING.md) explains how to share a change and compare the same view before and after.
 
 ## License

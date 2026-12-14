@@ -1,8 +1,8 @@
 # بُستان النَّسيم · The Grand Conservatory
 
-هذا النص يجمع اختيارات التصميم التي تبلورت على مراحل في صياغة جديدة. انسخ الفقرة العربية أو نظيرتها الإنجليزية كاملة.
+هذا النص يجمع اختيارات التصميم التي تبلورت على مراحل في صياغة جديدة. انسخ الفقرة العربية أو نظيرتها الإنجليزية كاملة. تقدر تقرأ [الطلب الأول والرسائل التالية](Prompt.md) و[توجيه تحسين الواقعية اللاحق](realism.md) بنصّهما الأصلي.
 
-This reconstructed brief combines design decisions from several iterations. Copy either language version in full. The [original realism brief](Prompt.md) is preserved separately.
+This reconstructed brief combines design decisions from several iterations. Copy either language version in full. Read [the first prompt and follow-ups](Prompt.md) and [the later realism brief](realism.md) for the original wording.
 
 ## العربية
 
