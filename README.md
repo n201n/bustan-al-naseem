@@ -56,7 +56,7 @@ Run `npm test` to rebuild and check the bundle, fonts, audio banks and camera pa
 ## How the garden was made
 
 - [Development guide](docs/GUIDE.md) covers the renderer, audio samples, controls, optional Blender and sky generation steps, and performance trade-offs.
-- [The first prompt and follow-ups](prompts/Prompt.md) show how two images of an overgrown station inspired a white Mediterranean garden with Arabic lettering. The [Afterlight brief](prompts/realism.md) came later, when the garden was already playable.
+- Codex selected [15 prompts in chronological order](prompts/history.md) from a longer conversation about the single-player game. The first came with two images of an overgrown train station. The [original Afterlight file, Prompt.md](prompts/Prompt.md), belongs to entry 06.
 - The [prompt collection](prompts/README.md) includes the [seven texture prompts](Textures.md), a reconstructed design brief and bilingual examples for editing the game.
 - [Contributing](CONTRIBUTING.md) explains how to share a change and compare the same view before and after.
 
